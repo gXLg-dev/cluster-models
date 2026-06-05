@@ -1,7 +1,7 @@
 # Cluster Models
 Custom 3D models for the cluster
 
-<img width="auto" height="400" alt="Home Cluster" src="https://github.com/user-attachments/assets/858046cc-cdb3-405e-a0e5-ab39b82214e7" />
+<img width="auto" height="400" alt="Home Cluster" src="https://github.com/user-attachments/assets/f0c6e2f1-0ca9-44a6-a209-65020a439bb9" />
 
 # Credits
 
